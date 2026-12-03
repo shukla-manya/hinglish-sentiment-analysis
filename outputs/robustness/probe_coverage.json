@@ -1,0 +1,89 @@
+{
+  "curated_rows": 42,
+  "curated_by_phenomenon": {
+    "abbreviation": 9,
+    "function_clipping": 9,
+    "informal_english": 9,
+    "romanization": 9,
+    "stacked": 6
+  },
+  "curated_by_sentiment": {
+    "negative": 14,
+    "neutral": 13,
+    "positive": 15
+  },
+  "corpus_rows_by_phenomenon": {
+    "abbreviation": 798,
+    "function_clipping": 1182,
+    "informal_english": 627,
+    "romanization": 128
+  },
+  "corpus_unique_originals": 2207,
+  "corpus_examples": [
+    {
+      "phenomenon": "romanization",
+      "original": "1 ye niymit defined time frame nahin karti hai",
+      "modified": "1 ye niymit defined time frame nahi karti hai",
+      "n_replacements": 1
+    },
+    {
+      "phenomenon": "romanization",
+      "original": "4:10 Ab to inke bhi review par vishwas nahi hota..Achhi movie ko bekar aur bekar ko acchi batane lag jaate hai",
+      "modified": "4:10 Ab to inke bhi review par vishwas nahi hota..Achhi movie ko bekar aur bekar ko achi batane lag jaate hai",
+      "n_replacements": 1
+    },
+    {
+      "phenomenon": "abbreviation",
+      "original": "\"Dar gayi\" and \"kar Gaya\" was so on point \ud83d\ude02\ud83d\ude02\ud83d\ude02",
+      "modified": "\"Dar gyi\" and \"kar Gya\" was so on point \ud83d\ude02\ud83d\ude02\ud83d\ude02",
+      "n_replacements": 2
+    },
+    {
+      "phenomenon": "abbreviation",
+      "original": "\"picture buri nahi..wahiyat hai\"PJ never disappoints",
+      "modified": "\"picture buri nhi..wahiyat hai\"PJ never disappoints",
+      "n_replacements": 1
+    },
+    {
+      "phenomenon": "function_clipping",
+      "original": "\" Zain Indonesia fans sy milne gya tha ya Nachne !! \u00f0\u0178\u2122\u2020\u00f0\u0178\u02dc\u00ab\u00f0\u0178\u02dc\u201a\u00f0\u0178\u02dc\u2019 \u00f0\u0178\u2019\u00a6\u00f0\u0178\u2019\u00a6 \" Shadi ki umer ho gai hai shayed apni Shaadi py nachn \u00e2\u20ac\u00a6",
+      "modified": "\" Zain Indonesia fans sy milne gya tha ya Nachne !! \u00f0\u0178\u2122\u2020\u00f0\u0178\u02dc\u00ab\u00f0\u0178\u02dc\u201a\u00f0\u0178\u02dc\u2019 \u00f0\u0178\u2019\u00a6\u00f0\u0178\u2019\u00a6 \" Shadi ki umer ho gai h shayed apni Shaadi py nachn \u00e2\u20ac\u00a6",
+      "n_replacements": 1
+    },
+    {
+      "phenomenon": "function_clipping",
+      "original": "\"Aadhe to saalo se sauce wala love gaa rhe hai\" was epic \ud83d\ude02\ud83d\ude02\ud83d\ude02",
+      "modified": "\"Aadhe to saalo se sauce wala love gaa rhe h\" was epic \ud83d\ude02\ud83d\ude02\ud83d\ude02",
+      "n_replacements": 1
+    },
+    {
+      "phenomenon": "informal_english",
+      "original": "# Baarish - What a show ! The finest performance by @ TheSharmanJoshi . We missed you on screen but if this is what you \u2026",
+      "modified": "# Baarish - Wat a show ! The finest performance by @ TheSharmanJoshi . We missed u on screen but if dis is wat u \u2026",
+      "n_replacements": 5
+    },
+    {
+      "phenomenon": "informal_english",
+      "original": "# InspirationOfMillions @ Gurmeetramrahim Good evening guru g Bless us nd give us power 4 Sewa Simran and Parmart \u2026",
+      "modified": "# InspirationOfMillions @ Gurmeetramrahim Gud evening guru g Bless us nd give us power 4 Sewa Simran and Parmart \u2026",
+      "n_replacements": 1
+    }
+  ],
+  "curated_exact_overlap_with_splits": {
+    "train": {
+      "count": 0,
+      "originals": []
+    },
+    "validation": {
+      "count": 0,
+      "originals": []
+    },
+    "test": {
+      "count": 0,
+      "originals": []
+    }
+  },
+  "model_scores_included": false,
+  "test_sha256": "2ab0256415902f5246eb58bfa47ce2a8ca08dc957727a2c97d023aa7f33e3595",
+  "test_rows": 3832
+}

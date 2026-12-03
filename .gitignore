@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+nltk_data/
+
+# Generated pictures can be recreated by the setup notebook.
+outputs/figures/*
+!outputs/figures/.gitkeep
+
+# Keep the tiny hand-written sample. Ignore future downloaded datasets.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/sample_sentences.csv
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained model files belong here later and are usually large.
+models/*
+!models/.gitkeep

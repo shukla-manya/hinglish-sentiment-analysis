@@ -1,0 +1,16 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#b5522a"
+backgroundColor = "#f3eee4"
+secondaryBackgroundColor = "#fffdf8"
+textColor = "#1c1916"
+baseRadius = "0.9rem"
+buttonRadius = "999px"
+font = "Source Sans 3:https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;560;650&display=swap"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&display=swap"

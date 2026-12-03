@@ -1,0 +1,43 @@
+pair_id,sentiment,phenomenon,source,original,modified,change_note
+R01,positive,romanization,constructed,Bahut achha hai,Bahut accha hai,achha to accha
+R02,positive,romanization,constructed,Bahut acchi movie thi,Bahut achi movie thi,acchi to achi
+R03,positive,romanization,constructed,Bohot maza aaya,Bahut maza aaya,bohot to bahut
+R04,negative,romanization,constructed,Yeh achha nahi tha,Yeh accha nahi tha,achha to accha
+R05,negative,romanization,constructed,Bohot bura laga,Bahut bura laga,bohot to bahut
+R06,negative,romanization,constructed,Service theek nahi thi,Service thik nahi thi,theek to thik
+R07,neutral,romanization,constructed,Aaj mausam theek hai,Aaj mausam thik hai,theek to thik
+R08,neutral,romanization,constructed,Naam theek se likho,Naam thik se likho,theek to thik
+R09,neutral,romanization,constructed,Yeh bohot bada sheher hai,Yeh bahut bada sheher hai,bohot to bahut
+A01,positive,abbreviation,constructed,Yeh pasand hai,Yeh psnd hai,pasand to psnd
+A02,positive,abbreviation,constructed,Mast movie thi,Mst movie thi,mast to mst
+A03,positive,abbreviation,constructed,Maza aaya yaar,Maza aya yaar,aaya to aya
+A04,negative,abbreviation,constructed,Kya bakwas hai,Kya bkwas hai,bakwas to bkwas
+A05,negative,abbreviation,constructed,Yeh nahi chahiye,Yeh nhi chahiye,nahi to nhi
+A06,negative,abbreviation,constructed,Mujhe dukh hua,Mjhe dukh hua,mujhe to mjhe
+A07,neutral,abbreviation,constructed,Letter aaya aaj,Letter aya aaj,aaya to aya
+A08,neutral,abbreviation,constructed,Mujhe station chahiye,Mjhe station chahiye,mujhe to mjhe
+A09,neutral,abbreviation,constructed,Nahi pata abhi,Nhi pata abhi,nahi to nhi
+C01,positive,function_clipping,constructed,Bahut achha hai,Bahut achha h,hai to h
+C02,positive,function_clipping,constructed,Mast movie hai,Mast movie h,hai to h
+C03,positive,function_clipping,constructed,Yeh gaana pasand hai,Yeh gaana pasand h,hai to h
+C04,negative,function_clipping,constructed,Kya bakwas hai,Kya bakwas h,hai to h
+C05,negative,function_clipping,constructed,Bahut bura hai,Bahut bura h,hai to h
+C06,negative,function_clipping,constructed,Pasand nahi hai,Pasand nahi h,hai to h
+C07,neutral,function_clipping,constructed,Meeting shaam ko hai,Meeting shaam ko h,hai to h
+C08,neutral,function_clipping,constructed,Station yahan hai,Station yahan h,hai to h
+C09,neutral,function_clipping,constructed,Class abhi hai,Class abhi h,hai to h
+E01,positive,informal_english,constructed,This is nice,Dis is nice,this to dis
+E02,positive,informal_english,constructed,The food is good,The food is gud,good to gud
+E03,positive,informal_english,constructed,A very nice day,A vry nice day,very to vry
+E04,negative,informal_english,constructed,This is awful,Dis is awful,this to dis
+E05,negative,informal_english,constructed,The food is not good,The food is not gud,good to gud
+E06,negative,informal_english,constructed,What a mess,Wat a mess,what to wat
+E07,neutral,informal_english,constructed,What is the time,Wat is the time,what to wat
+E08,neutral,informal_english,constructed,This file is ready,Dis file is ready,this to dis
+E09,neutral,informal_english,constructed,You have one message,U have one message,you to u
+U01,positive,stacked,user_example,Bahut achha hai,Bahut accha h,achha to accha and hai to h
+U02,negative,stacked,user_example,Mujhe pasand nahi aaya,Mujhe psnd nhi aya,pasand nahi and aaya shortened together
+U03,negative,stacked,user_example,Kya bakwas hai,Kya bkwas h,bakwas to bkwas and hai to h
+U04,positive,stacked,user_example,Bahut mast movie thi,Bhut mst movie thi,bahut to bhut and mast to mst
+U05,positive,stacked,user_example,This is very good,Dis is very gud,this to dis and good to gud
+S01,neutral,stacked,constructed,Yeh theek hai,Yeh thik h,theek to thik and hai to h

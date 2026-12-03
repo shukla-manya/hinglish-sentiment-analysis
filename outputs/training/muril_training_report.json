@@ -1,0 +1,109 @@
+{
+  "model_key": "muril",
+  "display_name": "MuRIL",
+  "model_name": "google/muril-base-cased",
+  "architecture": {
+    "model_type": "bert",
+    "architectures": [
+      "BertForMaskedLM"
+    ],
+    "hidden_size": 768,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 12,
+    "intermediate_size": 3072,
+    "vocab_size": 197285,
+    "max_position_embeddings": 512,
+    "tokenizer_class": "BertTokenizer",
+    "tokenizer_name_or_path": "google/muril-base-cased",
+    "num_parameters": 237558531,
+    "num_trainable_parameters": 237558531
+  },
+  "label2id": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "max_length": 128,
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "requested_batch_size": 8,
+  "seed": 42,
+  "optimizer": "adamw_torch",
+  "lr_scheduler_type": "linear",
+  "warmup_steps": 0,
+  "weight_decay": 0.0,
+  "metric_for_best_model": "eval_loss",
+  "memory_plan": {
+    "device": "mps",
+    "device_name": "Apple GPU via MPS",
+    "memory_gb": null,
+    "physical_batch_size": 4,
+    "gradient_accumulation_steps": 2,
+    "fp16": false,
+    "bf16": true,
+    "gradient_checkpointing": true,
+    "dataloader_pin_memory": false
+  },
+  "rows": {
+    "train": 17821,
+    "validation": 3820,
+    "test_loaded_not_used": 3832
+  },
+  "sentences_truncated_at_128": {
+    "train": 25,
+    "validation": 8
+  },
+  "test_used_for_training_or_tuning": false,
+  "best_model_checkpoint": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/muril-hinglish/checkpoints/checkpoint-4456",
+  "best_epoch": 2.0,
+  "best_validation_loss": 0.8422099947929382,
+  "best_validation_accuracy": 0.6337696335078534,
+  "best_validation_macro_f1": 0.6351883895719866,
+  "validation_history": [
+    {
+      "epoch": 1.0,
+      "step": 2228,
+      "eval_loss": 0.886084258556366,
+      "eval_accuracy": 0.5924083769633508,
+      "eval_macro_f1": 0.58737796033094,
+      "eval_runtime_seconds": 27.8069
+    },
+    {
+      "epoch": 2.0,
+      "step": 4456,
+      "eval_loss": 0.8422099947929382,
+      "eval_accuracy": 0.6337696335078534,
+      "eval_macro_f1": 0.6351883895719866,
+      "eval_runtime_seconds": 28.3922
+    },
+    {
+      "epoch": 3.0,
+      "step": 6684,
+      "eval_loss": 0.8480448126792908,
+      "eval_accuracy": 0.6450261780104712,
+      "eval_macro_f1": 0.6487613723468489,
+      "eval_runtime_seconds": 28.4148
+    }
+  ],
+  "saved_model_dir": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/muril-hinglish",
+  "saved_weight_bytes": 950257668,
+  "loss_plot": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/training/muril_loss.png",
+  "source_sha256": {
+    "train": "d26f38749ddd5ae15319f5174ecf20bf79b6433bb8f5a24e06cffbd86044f592",
+    "validation": "2cc19cca05cb96bcef8f6cde6257234a7b26b60c2dff83793c47404bbd3c5c5a",
+    "test": "2ab0256415902f5246eb58bfa47ce2a8ca08dc957727a2c97d023aa7f33e3595"
+  },
+  "resumed_from_checkpoint": null,
+  "resumed_from_epoch": null,
+  "resumed_from_global_step": null,
+  "wall_clock_scope": "full_training",
+  "wall_clock_note": null,
+  "this_process_started_at": "2026-11-13T03:24:42.404456+00:00",
+  "this_process_finished_at": "2026-11-13T05:14:56.856218+00:00",
+  "minutes": 110.2,
+  "trainer_loop_seconds": 6609.0,
+  "trainer_reported_train_runtime_seconds": 6607.8864,
+  "trainer_reported_train_loss": 1.6327151578746821,
+  "skipped_because_report_exists": false,
+  "checkpoints_removed_after_save": true
+}

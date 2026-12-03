@@ -1,0 +1,15 @@
+# Free, open-source libraries for Hinglish sentiment analysis.
+# Install in Google Colab from the setup notebook, or locally with:
+#   python3 -m pip install -r requirements.txt
+
+torch>=2.2
+transformers>=4.44
+accelerate>=1.1.0
+datasets>=2.21
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+nltk>=3.9
+streamlit>=1.39

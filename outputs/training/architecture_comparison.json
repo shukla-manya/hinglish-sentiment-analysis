@@ -1,0 +1,240 @@
+{
+  "task": "three-class Hinglish sentiment",
+  "labels": {
+    "negative": 0,
+    "neutral": 1,
+    "positive": 2
+  },
+  "test_used_for_training_or_tuning": false,
+  "shared_settings": {
+    "max_length": 128,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "requested_batch_size": 8,
+    "seed": 42,
+    "optimizer": "adamw_torch",
+    "lr_scheduler_type": "linear",
+    "warmup_steps": 0,
+    "weight_decay": 0.0,
+    "metric_for_best_model": "eval_loss"
+  },
+  "split_sha256": {
+    "train": "d26f38749ddd5ae15319f5174ecf20bf79b6433bb8f5a24e06cffbd86044f592",
+    "validation": "2cc19cca05cb96bcef8f6cde6257234a7b26b60c2dff83793c47404bbd3c5c5a",
+    "test": "2ab0256415902f5246eb58bfa47ce2a8ca08dc957727a2c97d023aa7f33e3595"
+  },
+  "rows": {
+    "train": 17821,
+    "validation": 3820,
+    "test_loaded_not_used": 3832
+  },
+  "models": [
+    {
+      "model_key": "xlmr",
+      "display_name": "XLM-RoBERTa",
+      "model_name": "FacebookAI/xlm-roberta-base",
+      "saved_model_dir": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/xlm-roberta-hinglish",
+      "architecture": {
+        "model_type": "xlm-roberta",
+        "architectures": [
+          "XLMRobertaForSequenceClassification"
+        ],
+        "hidden_size": 768,
+        "num_hidden_layers": 12,
+        "num_attention_heads": 12,
+        "intermediate_size": 3072,
+        "vocab_size": 250002,
+        "max_position_embeddings": 514,
+        "tokenizer_class": "XLMRobertaTokenizer",
+        "tokenizer_name_or_path": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/xlm-roberta-hinglish/checkpoints/checkpoint-2228",
+        "num_parameters": 278045955,
+        "num_trainable_parameters": 278045955
+      },
+      "sentences_truncated_at_128": {
+        "train": 33,
+        "validation": 10
+      },
+      "best_epoch": 3.0,
+      "best_validation_loss": 0.8508889675140381,
+      "best_validation_accuracy": 0.6348167539267016,
+      "best_validation_macro_f1": 0.6371067224613775,
+      "validation_history": [
+        {
+          "epoch": 1.0,
+          "step": 2228,
+          "eval_loss": 0.914257824420929,
+          "eval_accuracy": 0.5751308900523561,
+          "eval_macro_f1": 0.573214797023044,
+          "eval_runtime_seconds": 27.898
+        },
+        {
+          "epoch": 2.0,
+          "step": 4456,
+          "eval_loss": 0.8584856390953064,
+          "eval_accuracy": 0.6164921465968587,
+          "eval_macro_f1": 0.6170628636922347,
+          "eval_runtime_seconds": 28.8188
+        },
+        {
+          "epoch": 3.0,
+          "step": 6684,
+          "eval_loss": 0.8508889675140381,
+          "eval_accuracy": 0.6348167539267016,
+          "eval_macro_f1": 0.6371067224613775,
+          "eval_runtime_seconds": 28.5304
+        }
+      ],
+      "wall_clock_scope": "continuation_only",
+      "minutes_this_process": 38.3,
+      "trainer_loop_seconds": 2294.6,
+      "wall_clock_note": "This process continued an unfinished run. Epochs already saved in the checkpoint are included in validation_history. wall_clock_minutes and trainer_loop_seconds cover only this process, not the earlier epochs, because that earlier process did not write a training report.",
+      "resumed_from_checkpoint": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/xlm-roberta-hinglish/checkpoints/checkpoint-2228",
+      "resumed_from_epoch": 1.0
+    },
+    {
+      "model_key": "muril",
+      "display_name": "MuRIL",
+      "model_name": "google/muril-base-cased",
+      "saved_model_dir": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/muril-hinglish",
+      "architecture": {
+        "model_type": "bert",
+        "architectures": [
+          "BertForMaskedLM"
+        ],
+        "hidden_size": 768,
+        "num_hidden_layers": 12,
+        "num_attention_heads": 12,
+        "intermediate_size": 3072,
+        "vocab_size": 197285,
+        "max_position_embeddings": 512,
+        "tokenizer_class": "BertTokenizer",
+        "tokenizer_name_or_path": "google/muril-base-cased",
+        "num_parameters": 237558531,
+        "num_trainable_parameters": 237558531
+      },
+      "sentences_truncated_at_128": {
+        "train": 25,
+        "validation": 8
+      },
+      "best_epoch": 2.0,
+      "best_validation_loss": 0.8422099947929382,
+      "best_validation_accuracy": 0.6337696335078534,
+      "best_validation_macro_f1": 0.6351883895719866,
+      "validation_history": [
+        {
+          "epoch": 1.0,
+          "step": 2228,
+          "eval_loss": 0.886084258556366,
+          "eval_accuracy": 0.5924083769633508,
+          "eval_macro_f1": 0.58737796033094,
+          "eval_runtime_seconds": 27.8069
+        },
+        {
+          "epoch": 2.0,
+          "step": 4456,
+          "eval_loss": 0.8422099947929382,
+          "eval_accuracy": 0.6337696335078534,
+          "eval_macro_f1": 0.6351883895719866,
+          "eval_runtime_seconds": 28.3922
+        },
+        {
+          "epoch": 3.0,
+          "step": 6684,
+          "eval_loss": 0.8480448126792908,
+          "eval_accuracy": 0.6450261780104712,
+          "eval_macro_f1": 0.6487613723468489,
+          "eval_runtime_seconds": 28.4148
+        }
+      ],
+      "wall_clock_scope": "full_training",
+      "minutes_this_process": 110.2,
+      "trainer_loop_seconds": 6609.0,
+      "wall_clock_note": null,
+      "resumed_from_checkpoint": null,
+      "resumed_from_epoch": null
+    },
+    {
+      "model_key": "mbert",
+      "display_name": "mBERT",
+      "model_name": "google-bert/bert-base-multilingual-cased",
+      "saved_model_dir": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/mbert-hinglish",
+      "architecture": {
+        "model_type": "bert",
+        "architectures": [
+          "BertForSequenceClassification"
+        ],
+        "hidden_size": 768,
+        "num_hidden_layers": 12,
+        "num_attention_heads": 12,
+        "intermediate_size": 3072,
+        "vocab_size": 119547,
+        "max_position_embeddings": 512,
+        "tokenizer_class": "BertTokenizer",
+        "tokenizer_name_or_path": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/mbert-hinglish/checkpoints/checkpoint-4456",
+        "num_parameters": 177855747,
+        "num_trainable_parameters": 177855747
+      },
+      "sentences_truncated_at_128": {
+        "train": 44,
+        "validation": 15
+      },
+      "best_epoch": 2.0,
+      "best_validation_loss": 0.8601629137992859,
+      "best_validation_accuracy": 0.6256544502617801,
+      "best_validation_macro_f1": 0.6264942350497064,
+      "validation_history": [
+        {
+          "epoch": 1.0,
+          "step": 2228,
+          "eval_loss": 0.8850687146186829,
+          "eval_accuracy": 0.5863874345549738,
+          "eval_macro_f1": 0.5850438544426725,
+          "eval_runtime_seconds": 33.1835
+        },
+        {
+          "epoch": 2.0,
+          "step": 4456,
+          "eval_loss": 0.8601629137992859,
+          "eval_accuracy": 0.6256544502617801,
+          "eval_macro_f1": 0.6264942350497064,
+          "eval_runtime_seconds": 35.0602
+        },
+        {
+          "epoch": 3.0,
+          "step": 6684,
+          "eval_loss": 0.9562599658966064,
+          "eval_accuracy": 0.6259162303664921,
+          "eval_macro_f1": 0.6274317562837535,
+          "eval_runtime_seconds": 36.7032
+        }
+      ],
+      "wall_clock_scope": "continuation_only",
+      "minutes_this_process": 19.0,
+      "trainer_loop_seconds": 1132.5,
+      "wall_clock_note": "This process continued an unfinished run. Epochs already saved in the checkpoint are included in validation_history. wall_clock_minutes and trainer_loop_seconds cover only this process, not the earlier epochs, because that earlier process did not write a training report.",
+      "resumed_from_checkpoint": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/models/mbert-hinglish/checkpoints/checkpoint-4456",
+      "resumed_from_epoch": 2.0
+    }
+  ],
+  "lowest_best_validation_loss": {
+    "value": 0.8422099947929382,
+    "models": [
+      "MuRIL"
+    ]
+  },
+  "highest_best_validation_macro_f1": {
+    "value": 0.6371067224613775,
+    "models": [
+      "XLM-RoBERTa"
+    ]
+  },
+  "highest_best_validation_accuracy": {
+    "value": 0.6348167539267016,
+    "models": [
+      "XLM-RoBERTa"
+    ]
+  },
+  "training_time_fully_comparable": false,
+  "figure": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/training/architecture_comparison.png",
+  "training_time_note": "At least one report timed only part of training. minutes_this_process is the measured time for that process and is not a full-run total when wall_clock_scope is continuation_only."
+}

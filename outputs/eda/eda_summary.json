@@ -1,0 +1,244 @@
+{
+  "dataset": "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/data/processed/hinglish_sentiment.csv",
+  "dataset_sha256": "ad24f047585813bab99e23ed6c3ca41b33a8c35fabe81bd027f152f3b2a23208",
+  "rows": 25893,
+  "sentiment_counts": {
+    "negative": 7849,
+    "neutral": 9461,
+    "positive": 8583
+  },
+  "sentiment_percent": {
+    "negative": 30.31,
+    "neutral": 36.54,
+    "positive": 33.15
+  },
+  "imbalance_ratio_largest_to_smallest": 1.205,
+  "equal_share_sentences": 8631.0,
+  "counts_by_source": {
+    "hinglish_youtube_comments": {
+      "negative": 1421,
+      "neutral": 767,
+      "positive": 992
+    },
+    "mendeley_hinglish_wtp7htm3ss": {
+      "negative": 537,
+      "neutral": 1202,
+      "positive": 976
+    },
+    "semeval2020_task9_hinglish": {
+      "negative": 5891,
+      "neutral": 7492,
+      "positive": 6615
+    }
+  },
+  "word_count": {
+    "definition": "Letter tokens of length at least 2, after dropping URL debris and rt.",
+    "overall_mean": 18.03,
+    "overall_median": 19.0,
+    "by_sentiment_mean": {
+      "negative": 19.04,
+      "neutral": 17.16,
+      "positive": 18.07
+    },
+    "by_sentiment_median": {
+      "negative": 20.0,
+      "neutral": 18.0,
+      "positive": 18.0
+    },
+    "character_mean_by_sentiment": {
+      "negative": 121.35,
+      "neutral": 113.93,
+      "positive": 120.38
+    },
+    "sentences_longer_than_40_words": 312,
+    "mean_by_source": {
+      "Mendeley": 18.5,
+      "SentiMix": 18.7,
+      "YouTube": 13.39
+    }
+  },
+  "code_mixing": {
+    "method": "A sentence is code-mixed when it has at least one word from the Roman-Hindi list and one word from the English list. Ambiguous spellings decide neither language.",
+    "counts_by_sentiment": {
+      "negative": {
+        "English list only": 470,
+        "Hindi list only": 3552,
+        "code-mixed": 3722,
+        "no listed word": 105
+      },
+      "neutral": {
+        "English list only": 1661,
+        "Hindi list only": 3373,
+        "code-mixed": 4176,
+        "no listed word": 251
+      },
+      "positive": {
+        "English list only": 2451,
+        "Hindi list only": 1965,
+        "code-mixed": 4052,
+        "no listed word": 115
+      }
+    },
+    "overall_counts": {
+      "code-mixed": 11950,
+      "Hindi list only": 8890,
+      "English list only": 4582,
+      "no listed word": 471
+    }
+  },
+  "emoji": {
+    "sentences_with_unicode_emoji": 4618,
+    "percent_by_sentiment": {
+      "negative": 15.96,
+      "neutral": 14.72,
+      "positive": 22.98
+    },
+    "sentences_with_sentimix_mojibake": 2083
+  },
+  "slang": {
+    "method": "Fixed slang list plus laughter spellings made only from h/a or h/e.",
+    "sentences_with_slang": 2665,
+    "percent_by_sentiment": {
+      "negative": 11.11,
+      "neutral": 9.62,
+      "positive": 10.29
+    }
+  },
+  "frequent_words": [
+    [
+      "hai",
+      8934
+    ],
+    [
+      "ki",
+      7238
+    ],
+    [
+      "ke",
+      5635
+    ],
+    [
+      "to",
+      5546
+    ],
+    [
+      "ko",
+      5540
+    ],
+    [
+      "ka",
+      4445
+    ],
+    [
+      "nahi",
+      4115
+    ],
+    [
+      "se",
+      3912
+    ],
+    [
+      "me",
+      3435
+    ],
+    [
+      "aur",
+      3364
+    ],
+    [
+      "is",
+      3084
+    ],
+    [
+      "you",
+      2991
+    ],
+    [
+      "ho",
+      2965
+    ],
+    [
+      "the",
+      2890
+    ],
+    [
+      "bhi",
+      2789
+    ]
+  ],
+  "frequent_content_words": [
+    [
+      "modi",
+      1435
+    ],
+    [
+      "sir",
+      1290
+    ],
+    [
+      "bjp",
+      1260
+    ],
+    [
+      "bhai",
+      1227
+    ],
+    [
+      "love",
+      1104
+    ],
+    [
+      "bahut",
+      1017
+    ],
+    [
+      "india",
+      959
+    ],
+    [
+      "good",
+      944
+    ],
+    [
+      "narendramodi",
+      920
+    ],
+    [
+      "desh",
+      871
+    ],
+    [
+      "movie",
+      851
+    ],
+    [
+      "best",
+      759
+    ],
+    [
+      "diya",
+      724
+    ],
+    [
+      "apne",
+      701
+    ],
+    [
+      "kuch",
+      694
+    ]
+  ],
+  "figures": [
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/01_class_counts.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/02_class_counts_by_source.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/03_sentence_length.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/04_length_by_source.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/05_frequent_words.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/06_content_words_by_sentiment.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/07_roman_hindi_content_words.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/08_code_mixing.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/09_emoji.png",
+    "/Users/manyashukla/Desktop/hinglish-sentiment-analysis/outputs/figures/eda/10_slang.png"
+  ],
+  "original_csv_unchanged": true
+}
